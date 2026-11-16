@@ -63911,11 +63911,11 @@
     ],
     "npColour": "quick",
     "npDamageMod": [
-      600,
       800,
-      900,
-      950,
-      1000
+      1000,
+      1100,
+      1150,
+      1200
     ],
     "hitsDistribution": {
       "a": [
