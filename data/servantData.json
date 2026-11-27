@@ -11946,7 +11946,7 @@
         12,
         22
       ],
-      "np": []
+      "np": [100]
     },
     "npGainCard": 71,
     "npGainNP": 71,
@@ -32086,7 +32086,7 @@
         30,
         40
       ],
-      "np": []
+      "np": [100]
     },
     "npGainCard": 106,
     "npGainNP": 106,
@@ -71563,7 +71563,7 @@
         33,
         51
       ],
-      "np": []
+      "np": [100]
     },
     "npGainCard": 0.0,
     "npGainNP": 0.0,
@@ -71713,7 +71713,7 @@
         26,
         35
       ],
-      "np": []
+      "np": [100]
     },
     "npGainCard": 0.0,
     "npGainNP": 0.0,
@@ -76130,7 +76130,7 @@
       "b": null,
       "q": null,
       "e": null,
-      "np": []
+      "np": [100]
     },
     "npGainCard": 0.0,
     "npGainNP": 0.0,
@@ -85100,7 +85100,7 @@
     "class": "foreigner",
     "attribute": "man",
     "levelDefault": 90,
-    "atkDefault": 13567,
+    "atkDefault": 12281,
     "atkMax": 15780,
     "atkGrowth": [
       1898,
