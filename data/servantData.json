@@ -806,10 +806,10 @@
     "npColour": "buster",
     "npDamageMod": [
       400,
-      500,
       550,
-      575,
-      600
+      625,
+      662.5,
+      700
     ],
     "hitsDistribution": {
       "q": [
@@ -26180,12 +26180,6 @@
   {
     "id": 153,
     "name": "Miyamoto Musashi",
-    "nickname": [
-      "musashi",
-      "missingno",
-      "datalost",
-      "153"
-    ],
     "class": "saber",
     "attribute": "man",
     "levelDefault": 90,
@@ -27436,12 +27430,6 @@
   {
     "id": 160,
     "name": "Arthur Pendragon (Prototype)",
-    "nickname": [
-      "protoarthur",
-      "protosaber",
-      "arthur",
-      "160"
-    ],
     "class": "saber",
     "attribute": "earth",
     "levelDefault": 90,
@@ -28319,10 +28307,6 @@
   {
     "id": 165,
     "name": "Suzuka Gozen",
-    "nickname": [
-      "suzuka",
-      "165"
-    ],
     "class": "saber",
     "attribute": "sky",
     "levelDefault": 80,
@@ -32932,7 +32916,7 @@
       14104,
       14212
     ],
-    "npColour": "bsuter",
+    "npColour": "buster",
     "npDamageMod": [
       600,
       800,
@@ -84889,30 +84873,40 @@
       12900
     ],
     "npColour": "quick",
-    "npDamageMod": [600,	800,	900,	950,	1000
+    "npDamageMod": [
+      600,
+      800,
+      900,
+      950,
+      1000
     ],
     "hitsDistribution": {
-      "a": [16,
+      "a": [
+        16,
         33,
         51
       ],
-      "b": [16,
+      "b": [
+        16,
         33,
         51
       ],
-      "q": [ 6,
+      "q": [
+        6,
         13,
         20,
         26,
         35
       ],
-      "e": [ 6,
+      "e": [
+        6,
         13,
         20,
         26,
         35
       ],
-      "np": [6,
+      "np": [
+        6,
         13,
         20,
         26,
@@ -85056,29 +85050,39 @@
       14496
     ],
     "npColour": "buster",
-    "npDamageMod": [300,	400,	450,	475,	500
+    "npDamageMod": [
+      300,
+      400,
+      450,
+      475,
+      500
     ],
     "hitsDistribution": {
-      "a": [16,
+      "a": [
+        16,
         33,
         51
       ],
-      "b": [16,
+      "b": [
+        16,
         33,
         51
       ],
-      "q": [10,
+      "q": [
+        10,
         20,
         30,
         40
       ],
-      "e": [6,
+      "e": [
+        6,
         13,
         20,
         26,
         35
       ],
-      "np": [10,
+      "np": [
+        10,
         20,
         30,
         40
