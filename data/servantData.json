@@ -78222,18 +78222,18 @@
     "npColour": "arts",
     "npColour1": "arts",
     "npDamageMod": [
-      450,
-      600,
-      675,
-      712.5,
-      750
-    ],
-    "npDamageMod1": [
       900,
       1200,
       1350,
       1425,
       1500
+    ],
+    "npDamageMod1": [
+      450,
+      600,
+      675,
+      712.5,
+      750
     ],
     "hitsDistribution": {
       "a": [
